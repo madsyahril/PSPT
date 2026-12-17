@@ -1,0 +1,6 @@
+{
+  "name": "Tata Kamera: Dari Obscura ke Layar Siaran",
+  "description": "Media Pembelajaran Interaktif (MPI) berbasis Universal Design for Learning (UDL) untuk mata pelajaran Tata Kamera SMK PSPT Fase F / Kelas XI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
